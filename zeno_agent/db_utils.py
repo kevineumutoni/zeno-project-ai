@@ -21,7 +21,6 @@ def adapt_vector(vec):
 register_adapter(np.ndarray, adapt_vector)
 register_adapter(list, adapt_vector)
 
-
 def init_db_pool():
     """Initialize database connection pool."""
     global db_pool
